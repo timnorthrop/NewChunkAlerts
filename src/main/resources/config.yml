@@ -1,0 +1,4 @@
+chunk-queue-cleanup-cooldown-ms: 15000
+chunk-queue-entry-expiration-time-ms: 180000
+max-queued-chunks: 100000
+notification-cooldown-ms: 60000

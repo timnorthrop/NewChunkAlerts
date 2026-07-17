@@ -5,7 +5,7 @@ know when they are exploring uncharted and unlooted territory. A lightweight, no
 takes advantage of the Paper API's `PlayerChunkLoadEvent` in tandem with Bukkit's `ChunkLoadEvent` to detect and notify
 players of newly generated chunks with great performance.
 
-![New Chunk Alerts demo screenshot](https://timnorthrop.com/images/switchboard/newchunkalerts/demo.png)
+![New Chunk Alerts demo screenshot](demo.png)
 
 The plugin was written for the purpose of exploration, but it could also be introduced as an interesting way to find
 players on PvP-enabled servers! If a player isn't generating any chunks far from spawn, it's evident someone's been

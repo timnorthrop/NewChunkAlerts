@@ -5,8 +5,3 @@ description: Lets players know when they're exploring uncharted territory!
 author: Tim Northrop
 website: https://timnorthrop.com
 api-version: '1.21.11'
-commands:
-  newchunkalerts:
-    description: Toggle new chunk alert notifications
-    usage: /newchunkalerts
-    aliases: [nca, newchunkalerts]
